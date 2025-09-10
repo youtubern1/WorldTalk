@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOGIN PAGE -->
+  <div id="loginPage" class="page">
+    <div class="login-box">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="text" id="nickname" placeholder="Nickname" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- CHAT PAGE -->
+  <div id="chatPage" class="page hidden">
+    <div class="chat-container">
+
+      <!-- HEADER -->
+      <div class="chat-header">
+        <h2 id="chatTitle">🌍 Ommaviy Chat</h2>
+        <div class="header-actions">
+          <span id="onlineCount">Online: 0</span>
+          <input type="text" id="searchInput" placeholder="🔍 Search...">
+          <button id="logoutBtn">Logout</button>
+        </div>
+      </div>
+
+      <!-- CHAT MESSAGES -->
+      <div class="messages" id="messages"></div>
+
+      <!-- CHAT INPUT -->
+      <div class="chat-input">
+        <input type="text" id="msgInput" placeholder="Write a message...">
+        <button id="sendBtn">Send</button>
+        <button id="fileBtn">📎</button>
+        <input type="file" id="fileInput" accept="image/*,video/*" hidden>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
